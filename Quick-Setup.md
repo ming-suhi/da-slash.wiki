@@ -1,4 +1,3 @@
-# Quick Setup
 ## Installation
 ##### Run npm install on command line or terminal.
 ```
