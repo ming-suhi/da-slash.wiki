@@ -4,9 +4,8 @@
 new Slash.Client(discord_client, config);
 ```
 #### methods
-###### .getCommands() - Returns a map of commands
 ###### .postCommands() - Posts/updates all commands
-###### .deleteCommand(guild, command_id_here) - Deletes chosen command from a certain guild
+###### .deleteCommand(guild_id_here, command_id_here) - Deletes chosen command from a certain guild
 ###### .matchCommand(interaction) - runs through all commands and executes match
 #### usage
 ```javascript
@@ -32,8 +31,7 @@ client.once('ready', () => {
   slash.postCommands();
   
   //deletes Command
-  let guild = client.guilds.cache.get(guild_id_here);
-  slash.deleteCommand(guild, command_id_here)
+  slash.deleteCommand(guild_id_here, command_id_here)
 })
 
 client.on('guildCreate', guild => {
