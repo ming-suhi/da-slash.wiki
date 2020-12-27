@@ -59,7 +59,7 @@ module.exports = new Slash.Command({
   permissions: ["SEND_MESSAGES"],
   options: [{
     "name": "content",
-    "descriptions": "message the bot will send",
+    "description": "message the bot will send",
     "type": 3 // Type 3 is string
   }]
   execute(interaction) {
