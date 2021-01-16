@@ -28,7 +28,7 @@ client.once('ready', () => {
   slash.postCommands();
   
   //deletes Command
-  slash.deleteCommand(guild_id_here, command_id_here)
+  slash.deleteCommand(command_id_here)
 })
 
 client.on('guildCreate', guild => {
