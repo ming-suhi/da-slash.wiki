@@ -3,12 +3,22 @@
 ```javascript
 new Slash.Command(data);
 ```
-#### data
-###### name - name of command
-###### description - description of command
-###### permissions - required permissions to execute command
-###### options - options for command
-###### execute - function to be executed, will not be executed if permissions are not met
+#### Object\<data\>
+###### name - String\<name of command\>
+###### required
+***
+###### description - String\<description of command\>
+###### required
+***
+###### permissions - Array Strings\<required permissions to execute command\>
+###### required
+***
+###### options - Array Objects\<options for command\>
+###### optional
+***
+###### execute - Function\<function to be executed\>
+###### will not be executed if permissions are not met
+###### required
 #### usage
 ```javascript
 commandOne.js
