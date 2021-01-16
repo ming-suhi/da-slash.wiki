@@ -4,19 +4,19 @@
 new Slash.Command(data);
 ```
 #### Object\<data\>
-###### name - String\<name of command\>
+###### name - String \<name of command\>
 ###### required
 ***
-###### description - String\<description of command\>
+###### description - String \<description of command\>
 ###### required
 ***
-###### permissions - Array Strings\<required permissions to execute command\>
+###### permissions - Array Strings \<required permissions to execute command\>
 ###### required
 ***
-###### options - Array Objects\<options for command\>
+###### options - Array Objects \<options for command\>
 ###### optional
 ***
-###### execute - Function\<function to be executed\>
+###### execute - Function \<function to be executed\>
 ###### required
 #### usage
 ```javascript
