@@ -1,31 +1,45 @@
 ## Slash Client
 #### constructor 
 ```javascript
-new Slash.Client(discord_client, config);
+new Slash.Client(discordClient, config);
 ```
+| Parameter     	| Type   	| Description      	| required 	|
+|---------------	|--------	|------------------	|----------	|
+| discordClient 	| object 	| discord client 	| true     	|
+| config        	| object 	| bot settings     	| true     	|
+
+***
+
+#### properties
+###### `.client` - discord client
+> ###### type: object
+###### `.config` - bot settings
+> ###### type: object
+
+***
+
 #### methods
-###### .commands() - Gets all commands
-###### returns Promise \<commands\>
+###### `.commands()` - Gets all commands
+> ###### returns Promise \<commands\>
+###### `.findCommand(commandName)` - Get a command by name
+> ###### returns Promise \<command\>
+| Parameter   	| Type   	| Description     	| required 	|
+|-------------	|--------	|-----------------	|----------	|
+| commandName 	| string 	| name of command 	| true     	|
+###### `.matchCommand(interaction)` - Runs through all commands and executes match
+> ###### returns Promise \<...command, securityCheck\>
+| Parameter   	| Type   	| Description              	| required 	|
+|-------------	|--------	|--------------------------	|----------	|
+| interaction 	| object 	| slash interaction object 	| true     	|
+###### `.postCommands()` - Posts/updates all commands
+> ###### returns void
+###### `.deleteCommand(commandID)` - Deletes chosen command from all guilds
+> ###### returns Promise \<commandID\>
+| Parameter   	| Type   	| Description     	| required 	|
+|-------------	|--------	|-----------------	|----------	|
+| commandID 	| string 	| id of command 	| true     	|
 
 ***
-
-###### .findCommand() - Get a command by name
-###### returns Promise \<command\>
-
-***
-
-###### .matchCommand(interaction) - Runs through all commands and executes match
-###### returns Promise \<...command, securityCheck\>
-
-***
-
-###### .postCommands() - Posts/updates all commands
-###### returns void
-
-***
-
-###### .deleteCommand(command_id_here) - Deletes chosen command from all guilds
-###### returns Promise \<commandID\>
 
 #### usage
 ```javascript
