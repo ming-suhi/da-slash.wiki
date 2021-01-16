@@ -3,6 +3,15 @@
 ```javascript
 new Slash.Interaction(discord_client, interaction)
 ```
+#### properties
+###### .client - get discord client
+###### Type Object
+***
+###### .config - the bot settings
+###### Type Object
+***
+###### .responseType - the InteractionResponseType
+###### Type Integer
 #### methods
 ###### .author() - get command user
 ###### returns Promise \<guildMember\>
