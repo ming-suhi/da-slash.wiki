@@ -1,23 +1,40 @@
 ## Slash Command
 #### constructor 
 ```javascript
-new Slash.Command(data);
+new Slash.Command(Object<data>);
 ```
-#### Object\<data\>
-###### name - String \<name of command\>
-###### required
+| Parameter   | Type          | Description                                  | required |
+|-------------|---------------|----------------------------------------------|----------|
+| name        | string        | name of command                              | true     |
+| description | string        | description of command                       | true     |
+| permissions | array strings | required user permissions to execute command | true     |
+| options     | array objects | options for command                          | false    |
+| execute     | function      | function to be executed                      | true     |
 ***
-###### description - String \<description of command\>
-###### required
+#### properties
+##### `.name` - command name
+> ###### type: string
+##### `.descriptions` - command descriptions
+> ###### type: string
+##### `.permssions` - required user permissions
+> ###### type: array strings
+##### `.options` - command options
+> ##### type: array objects
 ***
-###### permissions - Array Strings \<required permissions to execute command\>
-###### required
+#### methods
+##### `.expressionCheck(commandName)` - check command name
+| Parameter   	| Type   	| Description     	| required 	|
+|-------------	|--------	|-----------------	|----------	|
+| commandName 	| string 	| name of command 	| true     	|
+##### `.permissionCheck(user)` - check user permissions
+| Parameter 	| Type        	| Description    	| required 	|
+|-----------	|-------------	|----------------	|----------	|
+| user      	| GuildMember 	| a guild member 	| true     	|
+##### `.securityCheck(interaction)` - combination of expressionCheck and permissionCheck
+| Parameter   	| Type        	| Description              	| required 	|
+|-------------	|-------------	|--------------------------	|----------	|
+| interaction 	| Interaction 	| slash interaction object 	| true     	|
 ***
-###### options - Array Objects \<options for command\>
-###### optional
-***
-###### execute - Function \<function to be executed\>
-###### required
 #### usage
 ```javascript
 commandOne.js
