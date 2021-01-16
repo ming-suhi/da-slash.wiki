@@ -17,7 +17,6 @@ new Slash.Command(data);
 ###### optional
 ***
 ###### execute - Function\<function to be executed\>
-###### will not be executed if permissions are not met
 ###### required
 #### usage
 ```javascript
