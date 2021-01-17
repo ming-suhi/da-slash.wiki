@@ -1,10 +1,10 @@
 ## Slash Interaction
 #### constructor
 ```javascript
-new Slash.Interaction(discord_client, interaction)
+new Slash.Interaction(client, interaction)
 ```
 #### properties
-`.client` - get discord client
+###### `.client` - get discord client
 > ###### type: object
 ###### `.config` - the bot settings
 > ###### type: object
@@ -18,19 +18,19 @@ new Slash.Interaction(discord_client, interaction)
 ###### `.channel()` - get the channel the command was from
 ###### returns Promise \<channel\>
 ###### `.bot()` - gets the bot that handles this command
-###### returns Promise \<botGuildMember\>
+###### returns Promise \<guildMember\>
 ###### `.sendMessage(content)` - sends a message
-###### returns Promise \<messageData\>
+###### returns Promise \<message\>
 | Parameter 	| Type   	| Description                 	| required 	|
 |-----------	|--------	|-----------------------------	|----------	|
 | content   	| string 	| the string you want to send 	| true     	|
 ###### `.sendEphemeral(content)` - sends an ephemeral(user-visible only) message
-###### returns Promise \<messageData\>
+###### returns Promise \<message\>
 | Parameter 	| Type   	| Description                 	| required 	|
 |-----------	|--------	|-----------------------------	|----------	|
 | content   	| string 	| the string you want to send 	| true     	|
 ###### `.sendEmbed(embed)` - sends an embed
-###### returns Promise \<messageData\>
+###### returns Promise \<message\>
 | Parameter 	| Type          	| Description                	| required 	|
 |-----------	|---------------	|----------------------------	|----------	|
 | embed     	| Discord Embed 	| the embed you want to send 	| true     	|
