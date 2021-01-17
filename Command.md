@@ -12,29 +12,28 @@ new Slash.Command(Object<data>);
 | execute     | function      | function to be executed                      | true     |
 ***
 #### properties
-##### `.name` - command name
+###### `.name` - command name
 > ###### type: string
-##### `.descriptions` - command descriptions
+###### `.descriptions` - command descriptions
 > ###### type: string
-##### `.permssions` - required user permissions
+###### `.permssions` - required user permissions
 > ###### type: array strings
-##### `.options` - command options
+###### `.options` - command options
 > ##### type: array objects
 ***
 #### methods
-##### `.expressionCheck(name)` - check command name
-##### returns Promise \<...command, pass\>
+###### `.expressionCheck(name)` - check command name
+###### returns Promise \<...command, pass\>
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
 | name 	        | string 	| name of command 	| true     	|
-##### `.permissionCheck(user)` - check user permissions
-##### returns Promise \<...command, pass\>
+###### `.permissionCheck(user)` - check user permissions
+###### returns Promise \<...command, pass\>
 | Parameter 	| Type        	| Description    	| required 	|
 |-----------	|-------------	|----------------	|----------	|
 | user      	| GuildMember 	| a guild member 	| true     	|
-
-##### `.securityCheck(interaction)` - combination of expressionCheck and permissionCheck
-##### returns Promise \<...command, pass\>
+###### `.securityCheck(interaction)` - combination of expressionCheck and permissionCheck
+###### returns Promise \<...command, pass\>
 | Parameter   	| Type        	| Description              	| required 	|
 |-------------	|-------------	|--------------------------	|----------	|
 | interaction 	| Slash Interaction 	| a slash interaction 	| true     	|
