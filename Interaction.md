@@ -4,41 +4,36 @@
 new Slash.Interaction(discord_client, interaction)
 ```
 #### properties
-###### .client - get discord client
-###### Type Object
-***
-###### .config - the bot settings
-###### Type Object
-***
-###### .responseType - the InteractionResponseType
-###### Type Integer
+`.client` - get discord client
+> ###### type: object
+###### `.config` - the bot settings
+> ###### type: object
+###### `.responseType` - the InteractionResponseType
+> ###### type: number
 #### methods
-###### .author() - get command user
+###### `.author()` - get command user
 ###### returns Promise \<guildMember\>
-***
-###### .guild() - get guild of command user
+###### `.guild()` - get guild of command user
 ###### returns Promise \<guild\>
-***
-###### .channel() - get the channel the command was from
+###### `.channel()` - get the channel the command was from
 ###### returns Promise \<channel\>
-***
-###### .bot() - gets the bot that handles this command
+###### `.bot()` - gets the bot that handles this command
 ###### returns Promise \<botGuildMember\>
-***
-###### .sendMessage(content) - sends a message
+###### `.sendMessage(content)` - sends a message
 ###### returns Promise \<messageData\>
-
-***
-
-###### .sendEphemeral(content) - sends an ephemeral(user-visible only) message
+| Parameter 	| Type   	| Description                 	| required 	|
+|-----------	|--------	|-----------------------------	|----------	|
+| content   	| string 	| the string you want to send 	| true     	|
+###### `.sendEphemeral(content)` - sends an ephemeral(user-visible only) message
 ###### returns Promise \<messageData\>
-
-
-***
-
-###### .sendEmbed(discord_embed) - sends an embed
+| Parameter 	| Type   	| Description                 	| required 	|
+|-----------	|--------	|-----------------------------	|----------	|
+| content   	| string 	| the string you want to send 	| true     	|
+###### `.sendEmbed(embed)` - sends an embed
 ###### returns Promise \<messageData\>
-
+| Parameter 	| Type          	| Description                	| required 	|
+|-----------	|---------------	|----------------------------	|----------	|
+| embed     	| Discord Embed 	| the embed you want to send 	| true     	|
 #### usage
 ```javascript
 commandTwo.js
