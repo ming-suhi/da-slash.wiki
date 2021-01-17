@@ -1,7 +1,7 @@
 ### General
-> ##### Quick Setup
+> ##### [Quick Setup](https://github.com/xlyr-on/da-slash/wiki/Quick-Setup)
 
 ### Classes
-> ##### Client
-> ##### Command
-> ##### Interaction
+> ##### [Client](https://github.com/xlyr-on/da-slash/wiki/Client)
+> ##### [Command](https://github.com/xlyr-on/da-slash/wiki/Command)
+> ##### [Interaction](https://github.com/xlyr-on/da-slash/wiki/Interaction)
