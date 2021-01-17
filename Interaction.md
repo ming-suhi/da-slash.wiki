@@ -3,6 +3,11 @@
 ```javascript
 new Slash.Interaction(client, interaction)
 ```
+| Parameter   	| Type              	| Description         	| required 	|
+|-------------	|-------------------	|---------------------	|----------	|
+| client      	| Discord Client    	| a discord client    	| true     	|
+| interaction 	| Slash Interaction 	| a slash interaction 	| true     	|
+***
 #### properties
 ###### `.client` - get discord client
 > ###### type: object
@@ -10,6 +15,7 @@ new Slash.Interaction(client, interaction)
 > ###### type: object
 ###### `.responseType` - the InteractionResponseType
 > ###### type: number
+***
 #### methods
 ###### `.author()` - get command user
 ###### returns Promise \<guildMember\>
@@ -34,6 +40,7 @@ new Slash.Interaction(client, interaction)
 | Parameter 	| Type          	| Description                	| required 	|
 |-----------	|---------------	|----------------------------	|----------	|
 | embed     	| Discord Embed 	| the embed you want to send 	| true     	|
+***
 #### usage
 ```javascript
 commandTwo.js
