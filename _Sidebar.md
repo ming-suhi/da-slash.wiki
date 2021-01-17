@@ -1,7 +1,7 @@
 ### General
-### Topics
-### Examples
+> ##### Quick Setup
+
 ### Classes
-##### Client
-##### Command
-##### Interaction
+> ##### Client
+> ##### Command
+> ##### Interaction
