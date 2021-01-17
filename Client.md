@@ -12,7 +12,7 @@ new Slash.Client(discordClient, config);
 
 #### properties
 ###### `.client` - discord client
-> ###### type: object
+> ###### type: Discord Client
 ###### `.config` - bot settings
 > ###### type: object
 
