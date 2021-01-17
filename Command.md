@@ -1,7 +1,7 @@
 ## Slash Command
 #### constructor 
 ```javascript
-new Slash.Command(Object<data>);
+new Slash.Command({data});
 ```
 | Parameter   | Type          | Description                                  | required |
 |-------------|---------------|----------------------------------------------|----------|
