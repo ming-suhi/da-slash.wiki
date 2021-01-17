@@ -20,24 +20,24 @@ new Slash.Client(discordClient, config);
 
 #### methods
 ###### `.commands()` - Gets all commands
-> ###### returns Promise \<commands\>
-###### `.findCommand(commandName)` - Get a command by name
-> ###### returns Promise \<command\>
+###### returns Promise \<commands\>
+###### `.findCommand(name)` - Get a command by name
+###### returns Promise \<command\>
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
-| commandName 	| string 	| name of command 	| true     	|
+| name 	        | string 	| name of command 	| true     	|
 ###### `.matchCommand(interaction)` - Runs through all commands and executes match
-> ###### returns Promise \<...command, securityCheck\>
+###### returns Promise \<...command, securityCheck\>
 | Parameter   	| Type   	| Description              	| required 	|
 |-------------	|--------	|--------------------------	|----------	|
 | interaction 	| object 	| slash interaction object 	| true     	|
 ###### `.postCommands()` - Posts/updates all commands
-> ###### returns void
-###### `.deleteCommand(commandID)` - Deletes chosen command from all guilds
-> ###### returns Promise \<commandID\>
+###### returns void
+###### `.deleteCommand(id)` - Deletes chosen command from all guilds
+###### returns Promise \<commandID\>
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
-| commandID 	| string 	| id of command 	| true     	|
+| id 	        | string 	| id of command 	| true     	|
 
 ***
 
