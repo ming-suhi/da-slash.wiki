@@ -37,7 +37,7 @@ new Slash.Command(Object<data>);
 ##### returns Promise \<...command, pass\>
 | Parameter   	| Type        	| Description              	| required 	|
 |-------------	|-------------	|--------------------------	|----------	|
-| interaction 	| Interaction 	| slash interaction object 	| true     	|
+| interaction 	| Slash Interaction 	| a slash interaction 	| true     	|
 ***
 #### usage
 ```javascript
