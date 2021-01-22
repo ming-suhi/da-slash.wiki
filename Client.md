@@ -33,12 +33,6 @@ new Slash.Client(discordClient, config);
 | interaction 	| object 	| slash interaction object 	| true     	|
 ###### `.postCommands()` - Posts/updates all commands
 ###### returns void
-###### `.deleteCommand(id)` - Deletes chosen command from all guilds
-###### returns Promise \<commandID\>
-| Parameter   	| Type   	| Description     	| required 	|
-|-------------	|--------	|-----------------	|----------	|
-| id 	        | string 	| id of command 	| true     	|
-
 ***
 
 #### usage
@@ -62,14 +56,6 @@ const slash = new Slash.Client(client, config);
 
 client.once('ready', () => {
   //updates Commands
-  slash.postCommands();
-  
-  //deletes Command
-  slash.deleteCommand(command_id_here)
-})
-
-client.on('guildCreate', guild => {
-  //refreshes Commands to show changes at new guild
   slash.postCommands();
 })
 
