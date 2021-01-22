@@ -10,7 +10,6 @@ new Slash.Command({data});
 | permissions | array strings | required user permissions to execute command | true     |
 | options     | array objects | options for command                          | false    |
 | execute     | function      | function to be executed                      | true     |
-| guildOnly | boolean | coming soon! | true |
 ***
 #### properties
 ###### `.name` - command name
