@@ -37,19 +37,4 @@ new Slash.Command({data});
 ###### returns Promise \<...command, pass\>
 | Parameter   	| Type        	| Description              	| required 	|
 |-------------	|-------------	|--------------------------	|----------	|
-| interaction 	| Slash Interaction 	| a slash interaction 	| true     	|
-***
-#### usage
-```javascript
-commandOne.js
-module.exports = new Slash.Command({
-  name: 'hello',
-  description: 'sends a hello world message',
-  permissions: ["SEND_MESSAGES"],
-  execute(interaction) {
-  
-    interaction.sendMessage("Hello World")
-    
-  }
-})
-```
+| interaction 	| Interaction 	| a slash interaction 	| true     	|
