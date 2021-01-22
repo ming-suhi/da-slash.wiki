@@ -1,4 +1,4 @@
-## Slash GlobalCommand
+## Slash GlobalCommand extends Command
 #### constructor 
 ```javascript
 new Slash.Command({data});
