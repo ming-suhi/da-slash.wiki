@@ -26,14 +26,6 @@ const slash = new Slash.Client(client, config);
 client.once('ready', () => {
   //updates Commands
   slash.postCommands();
-  
-  //deletes Command
-  slash.deleteCommand(command_id_here)
-})
-
-client.on('guildCreate', guild => {
-  //refreshes Commands to show changes at new guild
-  slash.postCommands();
 })
 
 //emitted when a slash command is detected
