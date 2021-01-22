@@ -3,6 +3,7 @@
 
 ### Classes
 > ##### [Client](https://github.com/xlyr-on/da-slash/wiki/Client)
+> ##### [Command](https://github.com/xlyr-on/da-slash/wiki/Command)
 > ##### [GlobalCommand](https://github.com/xlyr-on/da-slash/wiki/GlobalCommand)
 > ##### [GuildCommand](https://github.com/xlyr-on/da-slash/wiki/GuildCommand)
 > ##### [Interaction](https://github.com/xlyr-on/da-slash/wiki/Interaction)
