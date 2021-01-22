@@ -1,4 +1,4 @@
-## Slash Interaction
+## Interaction
 #### constructor
 ```javascript
 new Slash.Interaction(client, interaction)
