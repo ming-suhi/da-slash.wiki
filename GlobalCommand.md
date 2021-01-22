@@ -22,6 +22,21 @@ new Slash.Command({data});
 > ##### type: array objects
 ***
 #### methods
+###### `.expressionCheck(name)` - check command name
+###### returns Promise \<...command, pass\>
+| Parameter   	| Type   	| Description     	| required 	|
+|-------------	|--------	|-----------------	|----------	|
+| name 	        | string 	| name of command 	| true     	|
+###### `.permissionCheck(user)` - check user permissions
+###### returns Promise \<...command, pass\>
+| Parameter 	| Type        	| Description    	| required 	|
+|-----------	|-------------	|----------------	|----------	|
+| user      	| GuildMember 	| a guild member 	| true     	|
+###### `.securityCheck(interaction)` - combination of expressionCheck and permissionCheck
+###### returns Promise \<...command, pass\>
+| Parameter   	| Type        	| Description              	| required 	|
+|-------------	|-------------	|--------------------------	|----------	|
+| interaction 	| Interaction 	| a slash interaction 	| true     	|
 ###### `.id(client)` - check command name
 ###### returns Promise \<id\>
 | Parameter   	| Type   	| Description     	| required 	|
