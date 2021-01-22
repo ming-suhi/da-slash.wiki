@@ -1,4 +1,4 @@
-## Slash GuildCommand extends Command
+## GuildCommand extends Command
 #### constructor 
 ```javascript
 new Slash.Command({data});
