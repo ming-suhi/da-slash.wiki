@@ -1,4 +1,4 @@
-## Slash Client
+## Client
 #### constructor 
 ```javascript
 new Slash.Client(discordClient, config);
