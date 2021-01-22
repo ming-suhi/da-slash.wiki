@@ -40,3 +40,19 @@ new Slash.Command({data});
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
 | client        | Client 	| a discord client	| true     	|
+***
+### usage
+```javascript
+commandTwo.js
+
+const Slash = require('da-slash');
+module.exports = new Slash.GuildCommand({
+  name: 'bye',
+  description: 'sends a bye message',
+  guilds: ["GuildIdHere"]
+  permissions: ["SEND_MESSAGES"],
+  execute(interaction) {
+    interaction.sendMessage("bye");
+  }
+})
+```
