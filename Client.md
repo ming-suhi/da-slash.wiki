@@ -30,7 +30,7 @@ new Slash.Client(discordClient, config);
 ###### returns Promise \<...command, securityCheck\>
 | Parameter   	| Type   	| Description              	| required 	|
 |-------------	|--------	|--------------------------	|----------	|
-| interaction 	| object 	| slash interaction object 	| true     	|
+| Interaction 	| object 	| slash interaction object 	| true     	|
 ###### `.postCommands()` - Posts/updates all commands
 ###### returns void
 ***
