@@ -37,3 +37,18 @@ new Slash.Command({data});
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
 | client        | Client 	| a discord client	| true     	|
+***
+#### usage
+```javascript
+commandOne.js
+
+const Slash = require('da-slash');
+module.exports = new Slash.GlobalCommand({
+  name: 'hello',
+  description: 'sends a hello message',
+  permissions: ["SEND_MESSAGES"],
+  execute(interaction) {
+    interaction.sendMessage("hello");
+  }
+})
+```
