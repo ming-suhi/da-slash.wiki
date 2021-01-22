@@ -1,4 +1,4 @@
-## Slash Command
+## Command
 #### constructor 
 ```javascript
 new Slash.Command({data});
