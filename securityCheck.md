@@ -1,0 +1,2 @@
+#### value is `true`\<[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)\> if user has required permission/s
+#### value is `false`\<[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)\> if user does not have the required permission/s
