@@ -1,60 +1,57 @@
 ## GuildCommand extends Command
 #### constructor 
 ```javascript
-new Slash.Command({data});
+new Slash.GuildCommand({data});
 ```
 | Parameter   | Type          | Description                                  | required |
 |-------------|---------------|----------------------------------------------|----------|
-| name        | string        | name of command                              | true     |
-| description | string        | description of command                       | true     |
-| guilds      | array strings | id of guilds to register command             | true     |
-| permissions | array strings | required user permissions to execute command | true     |
-| options     | array objects | options for command                          | false    |
-| execute     | function      | function to be executed                      | true     |
+| name        | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)        | name of command                              | true     |
+| description | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)| description of command                       | true     |
+| permissions | [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)\> | required user permissions to execute command | true     |
+| options     | [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)\> | options for command                          | false    |
+| execute     | [function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function)      | function to be executed                      | true     |
 ***
 #### properties
 ###### `.name` - command name
-> ###### type: string
+###### type: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 ###### `.descriptions` - command descriptions
-> ###### type: string
-###### `.guilds` - guilds the command is used in
-> ###### type: array strings
+###### type: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 ###### `.permssions` - required user permissions
-> ###### type: array strings
+###### type: [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)\>
 ###### `.options` - command options
-> ##### type: array objects
+###### type: [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)\>
 ***
 #### methods
 ###### `.expressionCheck(name)` - check command name
-###### returns Promise \<...command, pass\>
+###### returns Promise \<[...command](https://github.com/xlyr-on/da-slash/wiki/Command), [pass](https://github.com/xlyr-on/da-slash/wiki/pass)\>
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
-| name 	        | string 	| name of command 	| true     	|
+| name 	        | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)| name of command 	| true     	|
 ###### `.permissionCheck(user)` - check user permissions
-###### returns Promise \<...command, pass\>
+###### returns Promise \<[...command](https://github.com/xlyr-on/da-slash/wiki/Command), [pass](https://github.com/xlyr-on/da-slash/wiki/pass)\>
 | Parameter 	| Type        	| Description    	| required 	|
 |-----------	|-------------	|----------------	|----------	|
-| user      	| GuildMember 	| a guild member 	| true     	|
+| user      	| [GuildMember](https://discord.js.org/#/docs/main/stable/class/GuildMember) 	| a guild member 	| true     	|
 ###### `.securityCheck(interaction)` - combination of expressionCheck and permissionCheck
-###### returns Promise \<...command, pass\>
+###### returns Promise \<[...command](https://github.com/xlyr-on/da-slash/wiki/Command), [pass](https://github.com/xlyr-on/da-slash/wiki/pass)\>
 | Parameter   	| Type        	| Description              	| required 	|
 |-------------	|-------------	|--------------------------	|----------	|
-| interaction 	| Interaction 	| a slash interaction 	| true     	|
+| interaction 	| [Interaction](https://github.com/xlyr-on/da-slash/wiki/Interaction) 	| a slash interaction 	        | true     	|
 ###### `.id(client)` - check command name
-###### returns Promise \<commandGuilds\>
+###### returns Promise \<[Command.id](https://github.com/xlyr-on/da-slash/wiki/Command)\>
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
-| client        | Client 	| a discord client	| true     	|
+| client        | [Discord Client](https://discord.js.org/#/docs/main/stable/class/Client)| a discord client	| true     	|
 ###### `.post(client)` - posts command
-###### returns Promise \<command\>
+###### returns Promise \<[Command](https://github.com/xlyr-on/da-slash/wiki/Command)\>
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
-| client        | Client 	| a discord client	| true     	|
+| client        | [Discord Client](https://discord.js.org/#/docs/main/stable/class/Client)| a discord client	| true     	|
 ###### `.delete(client)` - deletes command
-###### returns Promise \<command\>
+###### returns Promise \<[Command](https://github.com/xlyr-on/da-slash/wiki/Command)\>
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
-| client        | Client 	| a discord client	| true     	|
+| client        | [Discord Client](https://discord.js.org/#/docs/main/stable/class/Client)| a discord client	| true     	|
 ***
 ### usage
 ```javascript
