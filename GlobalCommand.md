@@ -1,7 +1,7 @@
 ## GlobalCommand extends Command
 #### constructor 
 ```javascript
-new Slash.Command({data});
+new Slash.GlobalCommand({data});
 ```
 | Parameter   | Type          | Description                                  | required |
 |-------------|---------------|----------------------------------------------|----------|
