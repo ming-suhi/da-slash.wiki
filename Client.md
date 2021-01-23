@@ -5,16 +5,17 @@ new Slash.Client(discordClient, config);
 ```
 | Parameter   	| Type              	| Description         	| required 	|
 |-------------	|-------------------	|---------------------	|----------	|
-| client      	| Discord Client    	| a discord client    	| true     	|
+| client      	| [Discord Client](https://discord.js.org/#/docs/main/stable/class/Client)    	| a discord client    	| true     	|
 | config  	| object        	| bot settings   	| true     	|
+###### refer to usage below for config object structure
 
 ***
 
 #### properties
 ###### `.client` - discord client
-> ###### type: Discord Client
+###### type: Discord Client
 ###### `.config` - bot settings
-> ###### type: object
+###### type: object
 
 ***
 
@@ -30,7 +31,7 @@ new Slash.Client(discordClient, config);
 ###### returns Promise \<...command, securityCheck\>
 | Parameter   	| Type   	| Description              	| required 	|
 |-------------	|--------	|--------------------------	|----------	|
-| interaction 	| Interaction	| slash interaction object 	| true     	|
+| interaction 	| [Interaction](https://github.com/xlyr-on/da-slash/wiki/Interaction)	| slash interaction object 	| true     	|
 ###### `.postCommands()` - Posts/updates all commands
 ###### returns void
 ***
