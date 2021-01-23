@@ -6,29 +6,29 @@ new Slash.Client(discordClient, config);
 | Parameter   	| Type              	| Description         	| required 	|
 |-------------	|-------------------	|---------------------	|----------	|
 | client      	| [Discord Client](https://discord.js.org/#/docs/main/stable/class/Client)    	| a discord client    	| true     	|
-| config  	| object        	| bot settings   	| true     	|
+| config  	| [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)        	| bot settings   	| true     	|
 ###### refer to usage below for config object structure
 
 ***
 
 #### properties
 ###### `.client` - discord client
-###### type: Discord Client
+###### type: [Discord Client](https://discord.js.org/#/docs/main/stable/class/Client)
 ###### `.config` - bot settings
-###### type: object
+###### type: [object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
 
 ***
 
 #### methods
 ###### `.commands()` - Gets all commands
-###### returns Promise \<commands\>
+###### returns Promise \<[commands](https://github.com/xlyr-on/da-slash/wiki/commands)\>
 ###### `.findCommand(name)` - Get a command by name
-###### returns Promise \<command\>
+###### returns Promise \<[commands](https://github.com/xlyr-on/da-slash/wiki/commands)\>
 | Parameter   	| Type   	| Description     	| required 	|
 |-------------	|--------	|-----------------	|----------	|
-| name 	        | string 	| name of command 	| true     	|
+| name 	        | [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) 	| name of command 	| true     	|
 ###### `.matchCommand(interaction)` - Runs through all commands and executes match
-###### returns Promise \<...command, securityCheck\>
+###### returns Promise \<[...command](https://github.com/xlyr-on/da-slash/wiki/Command), [securityCheck](https://github.com/xlyr-on/da-slash/wiki/securityCheck)\>
 | Parameter   	| Type   	| Description              	| required 	|
 |-------------	|--------	|--------------------------	|----------	|
 | interaction 	| [Interaction](https://github.com/xlyr-on/da-slash/wiki/Interaction)	| slash interaction object 	| true     	|
