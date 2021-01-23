@@ -6,7 +6,7 @@ new Slash.Client(discordClient, config);
 | Parameter   	| Type              	| Description         	| required 	|
 |-------------	|-------------------	|---------------------	|----------	|
 | client      	| Discord Client    	| a discord client    	| true     	|
-| interaction 	| Slash Interaction 	| a slash interaction 	| true     	|
+| config  	| object        	| bot settings   	| true     	|
 
 ***
 
