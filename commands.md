@@ -1,0 +1,1 @@
+#### a [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map) of [GuildCommands](https://github.com/xlyr-on/da-slash/wiki/GuildCommand) and [GlobalCommands](https://github.com/xlyr-on/da-slash/wiki/GlobalCommand)
