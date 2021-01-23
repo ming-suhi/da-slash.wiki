@@ -21,7 +21,7 @@ new Slash.Client(discordClient, config);
 
 #### methods
 ###### `.commands()` - Gets all commands
-###### returns Promise \<[commands](https://github.com/xlyr-on/da-slash/wiki/commands)\>
+###### returns Promise \<Map\<[Command](https://github.com/xlyr-on/da-slash/wiki/Command)\>\>
 ###### `.findCommand(name)` - Get a command by name
 ###### returns Promise \<[Command](https://github.com/xlyr-on/da-slash/wiki/Command)\>
 | Parameter   	| Type   	| Description     	| required 	|
