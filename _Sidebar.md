@@ -1,9 +1,6 @@
 ### General
 > ##### [Quick Setup](https://github.com/xlyr-on/da-slash/wiki/Quick-Setup)
 
-### Guides
-> ##### [Deleting Commands](https://github.com/xlyr-on/da-slash/wiki/Deleting-Commands)
-
 ### Classes
 > ##### [Client](https://github.com/xlyr-on/da-slash/wiki/Client)
 > ##### [Command](https://github.com/xlyr-on/da-slash/wiki/Command)
